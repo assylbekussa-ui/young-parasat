@@ -83,7 +83,7 @@ a { color: inherit; } :focus-visible { outline: 3px solid var(--violet-soft); ou
 /* Пока карточка одна, она широкая: фото слева, анкета справа */
 @media (min-width: 760px) {
   .cards:has(> .card:only-child) { grid-template-columns: minmax(0, 1fr); }
-  .card:only-child { flex-direction: row; } .card:only-child .card__photo { flex: 0 0 42%; }
+  .card:only-child { flex-direction: row; } .card:only-child .card__photo { flex: 0 0 min(36%, 420px); }
   .card:only-child .card__body { padding: clamp(20px, 3.5vw, 48px); justify-content: center; }
   .card:only-child h2 { font-size: clamp(2.5rem, 5vw, 4.25rem); } .card:only-child .card__role, .card:only-child .card__facts, .card:only-child .card__hobby { font-size: 1.1875rem; }
   .card:only-child .card__facts { margin-top: 28px; gap: 12px; } .card:only-child .card__facts li::before { top: .55em; } .card:only-child .card__hobby { margin-block: 24px 30px; }
@@ -96,7 +96,7 @@ a { color: inherit; } :focus-visible { outline: 3px solid var(--violet-soft); ou
   <!-- ФОТО: вместо <canvas …></canvas> поставьте <img src="…" alt="Имя"> -->
   <div class="cards" id="residents">
     <article class="card" data-name="Асылбек" data-age="24 года">
-      <div class="card__photo"><img src="asyl.jpg" alt="Асылбек" width="800" height="1000"></div>
+      <div class="card__photo"><img src="asyl-2.jpg" alt="Асылбек" width="640" height="800"></div>
       <div class="card__body">
         <div class="card__head"><h2>Асылбек</h2><p>24 года</p></div>
         <p class="card__role">Резидент Young Parasat, Алматы</p>
